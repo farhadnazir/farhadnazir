@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Farhad Nazir 👋</h1>
-<p align="center"><b>Full-stack software developer</b> · Founder of <a href="https://www.techwinesolutions.com">Techwine Solutions</a> · Riyadh, Saudi Arabia</p>
+<p align="center"><b>AI agent and full-stack engineer</b> · Founder of <a href="https://www.techwinesolutions.com">Techwine Solutions</a> · Riyadh, Saudi Arabia</p>
 
 <p align="center">
   <a href="https://farhadnazir.com"><img src="https://img.shields.io/badge/Portfolio-farhadnazir.com-8c1d2c?style=flat-square" alt="Portfolio"></a>
@@ -8,20 +8,15 @@
   <a href="https://wa.me/966536566380"><img src="https://img.shields.io/badge/WhatsApp-%2B966%2053%20656%206380-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <h3>About me</h3>
-      <p>I design and build web applications, SaaS platforms, Flutter mobile apps and Windows desktop software, from system architecture through to production.</p>
-      <p>My flagship product is <a href="https://asaanoptics.com"><b>Asaan Optics</b></a>, optical shop software for Android and Windows that I founded and build on my own. Through my company Techwine Solutions I also build client systems such as online stores, ERPs and marketplaces.</p>
-      <p>Ask me about <b>Flutter</b>, <b>Laravel and Livewire</b>, <b>Node.js</b>, REST APIs, offline-first apps with SQLite, ZATCA e-invoicing and shipping apps to Google Play and the App Store.</p>
-      <p>Case studies, screenshots and contact details: <a href="https://farhadnazir.com"><b>farhadnazir.com</b></a></p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/235fcbc0-c1fa-47e6-adf9-845eba47a114" alt="Illustrated portrait of Farhad Nazir with the words 'Hello I'm Farhad, Software Engineer'" width="260">
-    </td>
-  </tr>
-</table>
+## About me
+
+I build AI assistants and agents into real products, and I build the products too: web applications, SaaS platforms, Flutter mobile apps and Windows desktop software.
+
+My flagship product is [**Asaan Optics**](https://asaanoptics.com), optical shop software that I founded and build on my own. I connected it to ZEISS lens ordering and took that integration through ZEISS's partner certification. Through my company Techwine Solutions I also build client systems such as online stores, ERPs and marketplaces.
+
+Ask me about **AI assistants**, **Next.js**, **Node.js**, **Flutter**, **Laravel and Livewire**, offline-first apps with SQLite, ZATCA e-invoicing and shipping apps to Google Play and the App Store.
+
+Case studies, screenshots and contact details: [**farhadnazir.com**](https://farhadnazir.com)
 
 ## Featured work
 
@@ -55,6 +50,7 @@ All case studies: **[farhadnazir.com/projects](https://farhadnazir.com/projects/
 
 ### Public repositories
 
+- [LendLoop](https://github.com/farhadnazir/lendloop): tool lending for neighbours, with roles enforced on the server and signed n8n automations for emails and reminders (Next.js, Convex, Clerk, n8n)
 - [Asaan Rental Pro](https://github.com/farhadnazir/Asaan_rental_app): offline Windows desktop app for landlords (Flutter, SQLite). [Download v1.0.0](https://github.com/farhadnazir/Asaan_rental_app/releases/tag/v1.0.0)
 - [SoftHouse Pro ERP](https://github.com/farhadnazir/Advance-ERP-System---Software-House-Task-Management): Laravel and Livewire ERP for software houses, with Kanban, time tracking, attendance, invoicing and a client portal
 - [Designers Glasses overview](https://github.com/farhadnazir/Next-Gen-Eyewear-E-Commerce-and-ERP): public overview of the eyewear store and admin ERP
@@ -62,6 +58,13 @@ All case studies: **[farhadnazir.com/projects](https://farhadnazir.com/projects/
 - [Techwine (first website)](https://github.com/farhadnazir/techwine): the first Techwine Solutions website, built with React and Vite
 
 ## Tech stack
+
+**AI and automation**<br>
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 **Mobile and desktop**<br>
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
